@@ -1,0 +1,15 @@
+{
+    "name": "com.mgs.canvas",
+    "version": "1.0.0",
+    "displayName": "Canvas",
+    "description": "Custom extensions for Unity Canvas component",
+    "unity": "2022.3",
+    "keywords": [
+        "canvas"
+    ],
+    "author": {
+        "name": "Mogoson",
+        "email": "mogoson@outlook.com",
+        "url": "https://github.com/mogoson"
+    }
+}
