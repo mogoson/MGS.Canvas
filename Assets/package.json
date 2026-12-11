@@ -3,7 +3,7 @@
     "version": "1.0.0",
     "displayName": "Canvas",
     "description": "Custom extensions for Unity Canvas component",
-    "unity": "2022.3",
+    "unity": "2021.3",
     "keywords": [
         "canvas"
     ],
